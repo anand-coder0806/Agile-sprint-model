@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+    background:#eef2f7;
+}
+
+a{
+    text-decoration:none;
+}
+
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+input:focus,
+textarea:focus{
+    box-shadow:none !important;
+    border-color:#0d6efd !important;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#0d6efd;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
